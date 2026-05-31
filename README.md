@@ -6,7 +6,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
 ## 🌐 Live Website
-**URL:** [https://Yashraj.aediax.com](https://Yashraj.aediax.com)
+**URL:** [https://yashraj-professional.web.app/](https://Yashraj.com)
 
 ## 📱 Website Pages
 - **Home:** `/` - Landing page with introduction
@@ -99,7 +99,7 @@ Yashraj-portfolio/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Yashrajthakur/portfolio.git
+git clone https://github.com/Yash21-tech/Yashraj-professional-portfolio.git
 cd portfolio
 ```
 
@@ -147,9 +147,9 @@ npm run deploy
 
 ### Meta Tags in `index.html`
 ```html
-<title>Yashraj Thakur | Tech Entrepreneur | Founder & CEO of AediaX</title>
-<meta name="description" content="Yashraj Thakur is a Tech Entrepreneur, Software Engineer, and Founder & CEO of AediaX Tech Private Limited." />
-<meta property="og:title" content="Yashraj Thakur | Founder & CEO of AediaX" />
+<title>Yashraj Thakur </title>
+<meta name="description" content="Yashraj Thakur is a Tech Entrepreneur, Software Engineer" />
+<meta property="og:title" content="Yashraj Thakur" />
 <meta property="og:url" content="https://Yashraj.aediax.com" />
 <meta property="og:image" content="https://Yashraj.aediax.com/og-image.png" />
 ```
@@ -207,20 +207,12 @@ npm run submit:sitemap
 
 ### Personal Links
 ```markdown
-- **Portfolio:** [https://Yashraj.aediax.com](https://Yashraj.aediax.com)
-- **Company:** [https://aediax.com](https://aediax.com)
-- **GitHub:** [https://github.com/Yashrajthakur](https://github.com/Yashrajthakur)
-- **LinkedIn:** [https://linkedin.com/in/Yashrajthakur](https://linkedin.com/in/Yashrajthakur)
-- **Email:** Yashrajthakurone@gmail.com
+- **Portfolio:**[https://yashraj-professional.web.app/]
+- **GitHub:** [[https://github.com/Yashrajthakur]
+- **LinkedIn:** [https://in.linkedin.com/in/yashraj-thakur-5b6710376]
+- **Email:** Yashrajthakur21yt@gmail.com
 ```
 
-### Project Links
-```markdown
-- **SUIIT Library:** [https://library.suiit.ac.in](https://library.suiit.ac.in)
-- **Namami India:** [https://namamiindia.co.in](https://namamiindia.co.in)
-- **Flavr Apogi:** [https://flavrapogi.com](https://flavrapogi.com)
-- **Pragati Security:** [https://pragatisecurity.com](https://pragatisecurity.com)
-```
 
 ## 🛠️ Available Scripts
 
@@ -247,14 +239,14 @@ For any queries or collaborations:
 
 ```yaml
 Name: Yashraj Thakur
-Role: Founder & CEO, AediaX Tech Private Limited
-Email: Yashrajthakurone@gmail.com
-Official: Yashrajthakur@aediax.com
+Role: Frontend Developer | React Developer
+Email: itsyashhere1@gmail.com
+Official: yashrajthakur21yt@gmail.com
 Phone: +91 95831 89146 (WhatsApp)
-Website: https://Yashraj.aediax.com
+Website: https://yashraj-professional.web.app/
 ```
 
 ---
 
-*Last Updated: January 2024*  
+*Last Updated: May 2026*  
 *Built with ❤️ using React & Firebase*
