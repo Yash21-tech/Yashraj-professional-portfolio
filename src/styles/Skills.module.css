@@ -1,0 +1,428 @@
+/* Skills.module.css */
+
+.container {
+  padding: 80px 20px;
+  background: #0a0a0a;
+  color: #ffffff;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.title {
+  font-weight: 700 !important;
+  margin-bottom: 8px !important;
+  font-size: 3.2rem !important;
+  color: #ffffff !important;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.title::after {
+  content: '';
+  display: block;
+  width: 100px;
+  height: 4px;
+  background: #e50914;
+  margin: 25px auto 0 auto;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #e50914;
+}
+
+.subtitle {
+  color: #b3b3b3 !important;
+  margin-bottom: 60px !important;
+  font-size: 1.25rem !important;
+  max-width: 800px;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  line-height: 1.6 !important;
+}
+
+.section {
+  margin-bottom: 60px;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 25px;
+  background: #141414;
+  border-radius: 16px;
+  border: 1px solid rgba(229, 9, 20, 0.15);
+  transition: all 0.3s ease;
+}
+
+.section:hover {
+  border-color: rgba(229, 9, 20, 0.4);
+  box-shadow: 0 0 25px rgba(229, 9, 20, 0.15);
+}
+
+.sectionTitle {
+  font-weight: 600 !important;
+  margin-bottom: 30px !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 1.8rem !important;
+  color: #e50914 !important;
+  text-shadow: 0 0 10px rgba(229, 9, 20, 0.5);
+}
+
+/* All Section Titles Netflix Red */
+
+.section:nth-child(2) .sectionTitle,
+.section:nth-child(3) .sectionTitle,
+.section:nth-child(4) .sectionTitle {
+  color: #e50914 !important;
+}
+
+.skillsList {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.skillItem {
+  text-align: left;
+}
+
+.skillNameIcon {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.skillName {
+  font-weight: 500 !important;
+  font-size: 1.1rem !important;
+  color: #ffffff !important;
+}
+
+.skillIcon {
+  font-size: 20px !important;
+  color: #e50914 !important;
+  filter: drop-shadow(0 0 6px rgba(229, 9, 20, 0.7));
+}
+
+.section:nth-child(2) .skillIcon,
+.section:nth-child(3) .skillIcon {
+  color: #e50914 !important;
+}
+
+.progressContainer {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.progressBar {
+  flex: 1;
+  height: 14px !important;
+  border-radius: 10px;
+  background: #1f1f1f !important;
+  overflow: hidden;
+}
+
+.progressBar .MuiLinearProgress-bar {
+  border-radius: 10px;
+  background: linear-gradient(
+    90deg,
+    #b20710,
+    #e50914,
+    #ff3b30
+  ) !important;
+
+  box-shadow:
+    0 0 10px rgba(229, 9, 20, 0.5),
+    0 0 20px rgba(229, 9, 20, 0.3);
+}
+
+.skillLevel {
+  min-width: 45px;
+  font-size: 14px !important;
+  text-align: right;
+  color: #e50914 !important;
+  font-weight: 700 !important;
+}
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.toolChip {
+  background: #141414 !important;
+  color: #ffffff !important;
+  font-weight: 500 !important;
+  padding: 12px 22px !important;
+  border-radius: 12px !important;
+
+  border: 1px solid rgba(229, 9, 20, 0.3) !important;
+
+  transition: all 0.3s ease !important;
+
+  backdrop-filter: blur(10px);
+}
+
+.toolChip:hover {
+  background: #1c1c1c !important;
+
+  border-color: #e50914 !important;
+
+  transform: translateY(-5px) scale(1.03);
+
+  box-shadow:
+    0 0 15px rgba(229, 9, 20, 0.4),
+    0 0 30px rgba(229, 9, 20, 0.25);
+}
+
+.toolIcon {
+  color: #e50914 !important;
+}
+
+/* Netflix Red Left Border */
+
+.toolChip:nth-child(1),
+.toolChip:nth-child(2),
+.toolChip:nth-child(3),
+.toolChip:nth-child(4),
+.toolChip:nth-child(5),
+.toolChip:nth-child(6) {
+  border-left: 4px solid #e50914;
+}
+
+/* Optional Glow Animation */
+
+@keyframes redGlow {
+  0% {
+    box-shadow: 0 0 5px rgba(229, 9, 20, 0.3);
+  }
+
+  50% {
+    box-shadow:
+      0 0 15px rgba(229, 9, 20, 0.6),
+      0 0 25px rgba(229, 9, 20, 0.4);
+  }
+
+  100% {
+    box-shadow: 0 0 5px rgba(229, 9, 20, 0.3);
+  }
+}
+
+.toolChip:hover {
+  animation: redGlow 1.5s infinite;
+}
+
+/* Extra Netflix Card Feel */
+
+.section {
+  position: relative;
+  overflow: hidden;
+}
+
+.section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 50%;
+  height: 100%;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(229, 9, 20, 0.08),
+    transparent
+  );
+
+  transition: 0.8s;
+}
+
+.section:hover::before {
+  left: 150%;
+}
+/* ========================= */
+/* TABLET */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+  .container {
+    padding: 60px 20px;
+  }
+
+  .title {
+    font-size: 2.5rem !important;
+  }
+
+  .subtitle {
+    font-size: 1.05rem !important;
+    margin-bottom: 50px !important;
+  }
+
+  .section {
+    padding: 20px;
+    margin-bottom: 40px;
+  }
+
+  .sectionTitle {
+    font-size: 1.5rem !important;
+  }
+
+  .skillName {
+    font-size: 1rem !important;
+  }
+
+  .progressBar {
+    height: 12px !important;
+  }
+
+  .skillLevel {
+    min-width: 40px;
+    font-size: 13px !important;
+  }
+
+  .tools {
+    gap: 12px;
+  }
+
+  .toolChip {
+    padding: 10px 16px !important;
+  }
+}
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+
+@media (max-width: 480px) {
+
+  .container {
+    padding: 50px 16px;
+  }
+
+  .title {
+    font-size: 2rem !important;
+    letter-spacing: 1px;
+  }
+
+  .title::after {
+    width: 80px;
+    height: 3px;
+  }
+
+  .subtitle {
+    font-size: 1rem !important;
+    margin-bottom: 40px !important;
+  }
+
+  .section {
+    padding: 18px;
+    margin-bottom: 35px;
+  }
+
+  .sectionTitle {
+    font-size: 1.3rem !important;
+  }
+
+  .skillsList {
+    gap: 18px;
+  }
+
+  .skillNameIcon {
+    gap: 8px;
+  }
+
+  .skillIcon {
+    font-size: 18px !important;
+  }
+
+  .skillName {
+    font-size: 0.95rem !important;
+  }
+
+  .progressContainer {
+    gap: 12px;
+  }
+
+  .progressBar {
+    height: 10px !important;
+  }
+
+  .skillLevel {
+    min-width: 35px;
+    font-size: 12px !important;
+  }
+
+  .toolChip {
+    padding: 8px 14px !important;
+    font-size: 0.9rem !important;
+  }
+}
+
+/* ========================= */
+/* EXTRA SMALL DEVICES */
+/* ========================= */
+
+@media (max-width: 360px) {
+
+  .title {
+    font-size: 1.7rem !important;
+  }
+
+  .subtitle {
+    font-size: 0.9rem !important;
+  }
+
+  .sectionTitle {
+    font-size: 1.15rem !important;
+  }
+
+  .toolChip {
+    font-size: 0.8rem !important;
+    padding: 6px 12px !important;
+  }
+}
+
+/* ========================= */
+/* NETFLIX SCROLLBAR */
+/* ========================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e50914;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff1f1f;
+}
+
+/* ========================= */
+/* NETFLIX SELECTION */
+/* ========================= */
+
+::selection {
+  background: #e50914;
+  color: white;
+}
+
+/* ========================= */
+/* FINAL RED GLOW */
+/* ========================= */
+
+.title,
+.sectionTitle {
+  text-shadow:
+    0 0 10px rgba(229, 9, 20, 0.5),
+    0 0 20px rgba(229, 9, 20, 0.2);
+}

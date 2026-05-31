@@ -1,0 +1,223 @@
+/* MAIN APP BAR (FIXED + CINEMATIC + NO BLUE BUG) */
+.appBar {
+  background-color: #111111 !important;
+  background-image: none !important;
+
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.85);
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+
+  transition: all 0.3s ease;
+}
+
+/* MUI OVERRIDE FIX (IMPORTANT) */
+.appBar.MuiAppBar-root {
+  background-color: #111111 !important;
+}
+
+/* TOOLBAR */
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 28px !important;
+  min-height: 72px !important;
+}
+
+/* LOGO */
+.logoContainer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.logoImage {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.logoImage:hover {
+  transform: scale(1.1) rotate(-4deg);
+  border-color: #E50914;
+  box-shadow: 0 0 15px rgba(229, 9, 20, 0.4);
+}
+
+.logoText {
+  font-weight: 800 !important;
+  font-size: 1.35rem !important;
+  background: linear-gradient(90deg, #E50914, #F5C518);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 0.5px;
+}
+
+/* DESKTOP NAV LINKS */
+.navLinks {
+  display: flex;
+  gap: 34px;
+  align-items: center;
+}
+
+.navLink {
+  color: #e5e5e5 !important;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  position: relative;
+  padding: 6px 0;
+  transition: all 0.3s ease;
+}
+
+/* underline glow */
+.navLink::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #E50914, #F5C518);
+  transition: 0.4s ease;
+  border-radius: 10px;
+}
+
+.navLink:hover {
+  color: #E50914 !important;
+  transform: translateY(-2px);
+}
+
+.navLink:hover::after {
+  width: 100%;
+}
+
+/* ACTIVE LINK */
+.activeLink {
+  color: #F5C518 !important;
+  font-weight: 600 !important;
+}
+
+.activeLink::after {
+  width: 100% !important;
+}
+
+/* MENU BUTTON */
+.menuButton {
+  display: none !important;
+  color: #E50914 !important;
+  transition: 0.3s ease;
+}
+
+.menuButton:hover {
+  background-color: rgba(229, 9, 20, 0.12) !important;
+  transform: scale(1.05);
+}
+
+/* DRAWER */
+.drawerContainer {
+  width: 280px;
+  height: 100%;
+  background: #111111;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* DRAWER LOGO */
+.drawerLogo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.drawerLogoImage {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.drawerLogoText {
+  font-weight: 700 !important;
+  font-size: 1.2rem !important;
+  background: linear-gradient(90deg, #E50914, #F5C518);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* DRAWER ITEMS */
+.drawerNavItem {
+  border-radius: 10px !important;
+  margin-bottom: 8px !important;
+  transition: all 0.3s ease !important;
+}
+
+.drawerNavItem:hover {
+  background: linear-gradient(90deg, rgba(229, 9, 20, 0.1), rgba(245, 197, 24, 0.1)) !important;
+  transform: translateX(6px);
+}
+
+.drawerNavItem .MuiListItemText-primary {
+  color: #e5e5e5 !important;
+}
+
+.drawerNavItem:hover .MuiListItemText-primary {
+  color: #E50914 !important;
+}
+
+/* ACTIVE DRAWER */
+.drawerActive .MuiListItemText-primary {
+  color: #F5C518 !important;
+  font-weight: 600 !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .navLinks {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  .navLinks {
+    display: none;
+  }
+
+  .menuButton {
+    display: flex !important;
+  }
+
+  .logoContainer {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 480px) {
+  .toolbar {
+    padding: 0 14px !important;
+  }
+
+  .logoText {
+    font-size: 1rem !important;
+  }
+}
+
+@media (max-width: 360px) {
+  .logoText {
+    display: none;
+  }
+}

@@ -1,0 +1,290 @@
+/* About.module.css - Cinematic Theme */
+
+.aboutContainer {
+  padding: 100px 5%;
+  background: linear-gradient(180deg, #111111 0%, #1a1a1a 100%);
+  color: #ffffff !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.aboutContainer::before,
+.aboutContainer::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(245, 197, 24, 0.4),
+    transparent
+  );
+}
+
+.aboutContainer::before {
+  top: 0;
+}
+
+.aboutContainer::after {
+  bottom: 0;
+}
+
+/* TITLE */
+
+.title {
+  font-weight: 800 !important;
+  font-size: 3.5rem !important;
+  text-align: center;
+  margin-bottom: 20px !important;
+  animation: fadeIn 0.8s ease forwards;
+  color: #ffffff !important;
+}
+
+.title::after {
+  content: '';
+  width: 150px;
+  height: 4px;
+  display: block;
+  margin: 15px auto 0;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #E50914, #F5C518);
+}
+
+/* SUBTITLE */
+
+.subtitle {
+  color: #cfcfcf !important;
+  font-size: 1.5rem !important;
+  text-align: center;
+  margin-bottom: 50px !important;
+  opacity: 0;
+  animation: fadeIn 0.8s ease 0.2s forwards;
+}
+
+/* BIO */
+
+.bio {
+  max-width: 900px;
+  margin: 0 auto 30px;
+  font-size: 1.2rem !important;
+  text-align: center;
+  color: #e5e5e5 !important;
+  line-height: 1.8;
+  opacity: 0;
+  animation: fadeIn 0.8s ease 0.4s forwards;
+}
+
+/* CARD CONTAINER */
+
+.cardContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 900px;
+  margin: 60px auto 0;
+}
+
+/* CARD */
+
+.card {
+  background: linear-gradient(
+    145deg,
+    #1A1A1A,
+    #222222
+  ) !important;
+
+  border-radius: 20px !important;
+  border: 1px solid rgba(229, 9, 20, 0.2);
+
+  box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+
+  position: relative;
+  overflow: hidden;
+
+  animation: floatUp 6s ease-in-out infinite;
+
+  width: 100%;
+
+  color: white !important;
+
+  transition: 0.4s ease;
+}
+
+/* TOP LINE */
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+}
+
+/* CARD COLORS */
+
+.professionalRoleCard::before {
+  background: linear-gradient(
+    90deg,
+    #E50914,
+    #ff4d4d
+  );
+}
+
+.academicCard::before {
+  background: linear-gradient(
+    90deg,
+    #F5C518,
+    #FFD700
+  );
+}
+
+.familyCard::before {
+  background: linear-gradient(
+    90deg,
+    #E50914,
+    #F5C518
+  );
+}
+
+/* HOVER */
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  animation-play-state: paused;
+
+  box-shadow:
+    0 0 25px rgba(229,9,20,0.25),
+    0 0 40px rgba(245,197,24,0.20);
+}
+
+/* CONTENT */
+
+.card .MuiCardContent-root {
+  padding: 40px 35px !important;
+}
+
+/* CARD TITLE */
+
+.cardTitle {
+  font-size: 1.6rem !important;
+  font-weight: 700 !important;
+  margin-bottom: 20px;
+
+  color: #ffffff !important;
+}
+
+.professionalRoleCard .cardTitle {
+  color: #E50914 !important;
+}
+
+.academicCard .cardTitle {
+  color: #F5C518 !important;
+}
+
+.familyCard .cardTitle {
+  color: #ff5757 !important;
+}
+
+/* CARD TEXT */
+
+.cardText {
+  color: #d1d5db !important;
+  font-size: 1.1rem !important;
+  line-height: 1.7;
+}
+
+/* LINKS */
+
+.links {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.links .MuiLink-root {
+  color: #F5C518 !important;
+  margin-right: 15px;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+}
+
+.links .MuiLink-root::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+
+  background: linear-gradient(
+    90deg,
+    #E50914,
+    #F5C518
+  );
+
+  left: 0;
+  bottom: -2px;
+
+  transition: width 0.3s;
+}
+
+.links .MuiLink-root:hover::after {
+  width: 100%;
+}
+
+/* ANIMATIONS */
+
+@keyframes floatUp {
+  0%,100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .title {
+    font-size: 2.3rem !important;
+  }
+
+  .subtitle {
+    font-size: 1.1rem !important;
+  }
+
+  .bio {
+    font-size: 1rem !important;
+    text-align: left;
+  }
+
+  .card .MuiCardContent-root {
+    padding: 30px 25px !important;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,155 @@
+/* Main Container */
+.container {
+  padding: 100px 5%;
+  background: #111111;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Title */
+.title {
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  font-size: 3.2rem !important;
+  text-align: center;
+  margin-bottom: 20px !important;
+}
+
+.title::after {
+  content: '';
+  display: block;
+  width: 120px;
+  height: 4px;
+  background: linear-gradient(90deg, #E50914, #F5C518);
+  margin: 25px auto 0;
+  border-radius: 10px;
+}
+
+/* Subtitle */
+.subtitle {
+  color: #cfcfcf !important;
+  font-size: 1.2rem !important;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 80px auto !important;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 35px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Card */
+.card {
+  border-radius: 25px !important;
+  background: #1A1A1A !important;
+  border: 1px solid rgba(229, 9, 20, 0.2);
+  transition: all 0.4s ease !important;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Top Glow Line */
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #E50914, #F5C518);
+}
+
+/* Hover */
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 0 35px rgba(229, 9, 20, 0.5);
+  border-color: #E50914;
+}
+
+/* Content */
+.card .MuiCardContent-root {
+  padding: 40px 35px !important;
+}
+
+/* Icon */
+.icon {
+  font-size: 55px !important;
+  color: #F5C518 !important;
+  margin-bottom: 25px !important;
+  transition: 0.4s;
+}
+
+.card:hover .icon {
+  color: #E50914 !important;
+  transform: scale(1.15) rotate(8deg);
+}
+
+/* Card Title */
+.cardTitle {
+  color: #ffffff !important;
+  font-size: 1.5rem !important;
+  font-weight: 700 !important;
+  margin-bottom: 15px !important;
+}
+
+/* Card Text */
+.text {
+  color: #d0d0d0 !important;
+  line-height: 1.7 !important;
+  font-size: 1rem !important;
+}
+
+/* Tech Stack */
+.tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.tech .MuiChip-root {
+  background: rgba(229, 9, 20, 0.15) !important;
+  color: #F5C518 !important;
+  border: 1px solid rgba(245, 197, 24, 0.3);
+  transition: 0.3s;
+}
+
+.tech .MuiChip-root:hover {
+  background: #E50914 !important;
+  color: #ffffff !important;
+  transform: translateY(-3px);
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card {
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+/* Mobile */
+@media (max-width:768px) {
+  .title {
+    font-size: 2.2rem !important;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
